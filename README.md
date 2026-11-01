@@ -94,6 +94,6 @@ OTHER THINGS I WANT YOU TO KNOW ABOUT ME
 AUTHORS
        Adam Glenn.
 
-gekitsuu 0.1.3                   October 2026                      gekitsuu(1)
+gekitsuu 0.1.3                   November 2026                     gekitsuu(1)
 
 ```
