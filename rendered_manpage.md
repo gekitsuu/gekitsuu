@@ -1,6 +1,6 @@
 % gekitsuu(1) gekitsuu 0.1.3
 % Adam Glenn
-% November 2026
+% December 2026
 
 # NAME
 gekitsuu - Adam Glenn
